@@ -38,7 +38,7 @@
     "raven": "^2.6.3",
     "redis": "^2.8.0",
     "sequelize": "^4.38.0",
-    "sequelize-fixtures": "^0.7.0",
+    "sequelize-fixtures": "^1.2.0",
     "sha256": "^0.2.0",
     "sinon": "^1.17.4",
     "umzug": "^2.1.0",
