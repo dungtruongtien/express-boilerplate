@@ -37,7 +37,7 @@
     "query-string": "^6.8.2",
     "raven": "^2.6.3",
     "redis": "^2.8.0",
-    "sequelize": "^4.38.0",
+    "sequelize": "^6.37.8",
     "sequelize-fixtures": "^0.7.0",
     "sha256": "^0.2.0",
     "sinon": "^1.17.4",
